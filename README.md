@@ -1,21 +1,39 @@
-# React + TypeScript + Vite + shadcn/ui
+# Next Sip Personel Girişi
 
-This is a template for a new Vite project with React, TypeScript, and shadcn/ui.
+Next Sip çalışanları için shadcn/ui ile hazırlanmış responsive login ekranıdır.
 
-## Adding components
+## Kullanılan teknolojiler
 
-To add components to your app, run the following command:
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Radix UI
 
-```bash
-npx shadcn@latest add button
-```
+## Kullanılan shadcn bileşenleri
 
-This will place the ui components in the `src/components` directory.
+- Card
+- Input
+- Label
+- Button
 
-## Using components
+## Özellikler
 
-To use the components in your app, import them as follows:
+- E-posta ve şifre alanları
+- Zorunlu alan kontrolü
+- Responsive masaüstü ve mobil tasarım
+- Personel yönetim portalı tanıtım alanı
+- Şifremi unuttum ve destek bağlantıları
 
-```tsx
-import { Button } from "@/components/ui/button"
-```
+## Projeyi çalıştırma
+
+npm install
+
+npm run dev
+
+## Kaynaklar
+
+- https://ui.shadcn.com/
+- https://www.radix-ui.com/
+- https://tailwindcss.com/
